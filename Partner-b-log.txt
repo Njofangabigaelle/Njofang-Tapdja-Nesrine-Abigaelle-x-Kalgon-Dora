@@ -1,0 +1,4 @@
+I cloned the shared GITHUB repository onto my computer
+i created the featured/page-two branch and developed the second HTML PAGE.
+I pushed my branch to GITHUB,and partner A merged it into the main branch. 
+I also participated in the merged conflict exercise and helped resolve the conflict.
